@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#0b1220">
+
+<title>Trading With Purab</title>
+
+
+<!-- ================= META PIXEL ================= -->
+<!-- YOUR_PIXEL_ID की जगह अपनी Meta Pixel ID डालें -->
+
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','YOUR_PIXEL_ID');
+fbq('track','PageView');
+</script>
+
+
+<style>
+
+/* =========================
+   BASIC
+========================= */
+
+*{
+  box-sizing:border-box;
+}
+
+html,
+body{
+  margin:0;
+  padding:0;
+  width:100%;
+  min-height:100%;
+}
+
+body{
+
+  font-family:
+  Arial,
+  Helvetica,
+  sans-serif;
+
+  background:
+  radial-gradient(
+    circle at top,
+    #202b43 0%,
+    #0d1526 55%,
+    #070d18 100%
+  );
+
+  color:#ffffff;
+}
+
+
+/* =========================
+   PAGE
+========================= */
+
+.page{
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  padding:
+  15px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+
+  width:100%;
+
+  max-width:560px;
+
+  background:
+  linear-gradient(
+    145deg,
+    #1d263a,
+    #171f31
+  );
+
+  border:
+  1px solid
+  rgba(255,255,255,0.10);
+
+  border-radius:25px;
+
+  padding:
+  30px 24px 23px;
+
+  text-align:center;
+
+  box-shadow:
+  0 25px 70px
+  rgba(0,0,0,0.42);
+}
+
+
+/* =========================
+   PROFILE PHOTO
+========================= */
+
+.profile{
+
+  width:115px;
+
+  height:115px;
+
+  margin:
+  0 auto 20px;
+
+  border-radius:50%;
+
+  padding:3px;
+
+  border:
+  3px solid #ffd400;
+
+  background:#080b12;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 10px 30px
+  rgba(0,0,0,0.35);
+}
+
+
+.profile img{
+
+  width:100%;
+
+  height:100%;
+
+  display:block;
+
+  object-fit:cover;
+
+  border-radius:50%;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+h1{
+
+  margin:
+  0 0 12px;
+
+  color:#ffd400;
+
+  font-size:
+  clamp(30px,7vw,43px);
+
+  line-height:1.08;
+
+  font-weight:900;
+
+  letter-spacing:-0.5px;
+}
+
+
+/* =========================
+   MARKET
+========================= */
+
+.market{
+
+  color:#ffffff;
+
+  font-size:
+  clamp(17px,4vw,20px);
+
+  font-weight:900;
+
+  letter-spacing:.5px;
+
+  margin-bottom:10px;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.description{
+
+  color:#c5cedb;
+
+  font-size:
+  clamp(15px,3.5vw,17px);
+
+  font-weight:800;
+
+  line-height:1.45;
+
+  margin-bottom:20px;
+}
+
+
+/* =========================
+   JOIN BUTTON
+========================= */
+
+.join{
+
+  display:block;
+
+  width:100%;
+
+  padding:
+  18px 10px;
+
+  margin:
+  0 0 18px;
+
+  border-radius:15px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #22cf5b,
+    #18b950
+  );
+
+  color:#020a04;
+
+  text-decoration:none;
+
+  font-size:
+  clamp(18px,4vw,21px);
+
+  font-weight:900;
+
+  box-shadow:
+  0 10px 28px
+  rgba(32,197,90,0.22);
+
+  transition:
+  transform .2s ease,
+  box-shadow .2s ease;
+}
+
+
+.join:hover{
+
+  transform:
+  translateY(-2px);
+
+  box-shadow:
+  0 14px 35px
+  rgba(32,197,90,0.30);
+}
+
+
+.join:active{
+
+  transform:
+  scale(.98);
+}
+
+
+/* =========================
+   TRUST BOX
+========================= */
+
+.trust{
+
+  background:
+  #173640;
+
+  border:
+  1px solid
+  rgba(32,197,90,0.30);
+
+  border-radius:15px;
+
+  padding:
+  11px 8px;
+
+  margin-bottom:14px;
+}
+
+
+.trust div{
+
+  color:#ffffff;
+
+  font-size:
+  clamp(14px,3.5vw,16px);
+
+  font-weight:900;
+
+  line-height:1.7;
+}
+
+
+/* =========================
+   POINTS
+========================= */
+
+.points{
+
+  list-style:none;
+
+  padding:0;
+
+  margin:
+  0 0 18px;
+
+  text-align:left;
+}
+
+
+.points li{
+
+  color:#ffffff;
+
+  font-size:
+  clamp(15px,3.5vw,17px);
+
+  font-weight:900;
+
+  line-height:1.4;
+
+  padding:
+  7px 2px;
+}
+
+
+/* =========================
+   REDIRECT AREA
+========================= */
+
+.redirect{
+
+  padding-top:12px;
+
+  border-top:
+  1px solid
+  rgba(255,255,255,0.07);
+
+  color:#d5dbe5;
+
+  font-size:
+  clamp(12px,3vw,14px);
+
+  font-weight:900;
+
+  line-height:1.4;
+}
+
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+#timer{
+
+  color:#ffd400;
+
+  font-size:22px;
+
+  font-weight:900;
+
+  margin-top:4px;
+}
+
+
+/* =========================
+   RISK
+========================= */
+
+.risk{
+
+  margin-top:12px;
+
+  color:#778296;
+
+  font-size:10px;
+
+  font-weight:700;
+
+  line-height:1.4;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:480px){
+
+  .page{
+
+    padding:10px;
+  }
+
+
+  .card{
+
+    padding:
+    25px 18px 19px;
+
+    border-radius:21px;
+  }
+
+
+  .profile{
+
+    width:100px;
+
+    height:100px;
+
+    margin-bottom:17px;
+  }
+
+
+  h1{
+
+    font-size:30px;
+
+    margin-bottom:10px;
+  }
+
+
+  .market{
+
+    font-size:17px;
+
+    margin-bottom:8px;
+  }
+
+
+  .description{
+
+    font-size:14px;
+
+    margin-bottom:18px;
+  }
+
+
+  .join{
+
+    font-size:18px;
+
+    padding:
+    17px 8px;
+  }
+
+
+  .trust div{
+
+    font-size:14px;
+  }
+
+
+  .points li{
+
+    font-size:15px;
+
+    padding:6px 2px;
+  }
+
+
+  .redirect{
+
+    font-size:12px;
+  }
+
+
+  #timer{
+
+    font-size:20px;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="page">
+
+
+  <div class="card">
+
+
+    <!-- ================= PHOTO ================= -->
+
+    <!--
+      अपनी photo का नाम profile.jpg रखें
+      और GitHub में index.html के साथ रखें
+    -->
+
+    <div class="profile">
+
+      <img
+        src="profile.jpg"
+        alt="Trading With Purab">
+
+    </div>
+
+
+    <!-- ================= MAIN TITLE ================= -->
+
+    <h1>
+      TRADING WITH PURAB
+    </h1>
+
+
+    <!-- ================= MARKET ================= -->
+
+    <div class="market">
+      NIFTY • BANKNIFTY • OPTIONS
+    </div>
+
+
+    <!-- ================= DESCRIPTION ================= -->
+
+    <div class="description">
+      Daily Intraday Trading Signals &amp; Analysis
+    </div>
+
+
+    <!-- ================= JOIN ================= -->
+
+    <a
+      href="https://t.me/+XYwUOwwo3gBiOTA1"
+      class="join">
+
+      JOIN NOW FOR FREE TELEGRAM
+
+    </a>
+
+
+    <!-- ================= TRUST ================= -->
+
+    <div class="trust">
+
+      <div>
+        ✓ Trusted By 5,000+ Traders
+      </div>
+
+      <div>
+        ✓ Daily Consistent Setups
+      </div>
+
+    </div>
+
+
+    <!-- ================= POINTS ================= -->
+
+    <ul class="points">
+
+      <li>
+        ✓ 5–7 High Probability Trades
+      </li>
+
+      <li>
+        ✓ Exact Entry, SL &amp; Target
+      </li>
+
+      <li>
+        ✓ Beginner Friendly Guidance
+      </li>
+
+      <li>
+        ✓ Live Market Updates
+      </li>
+
+    </ul>
+
+
+    <!-- ================= AUTO REDIRECT ================= -->
+
+    <div class="redirect">
+
+      Telegram Access Will Open Automatically
+
+      <div id="timer">
+        10
+      </div>
+
+    </div>
+
+
+    <!-- ================= RISK ================= -->
+
+    <div class="risk">
+
+      ⚠ Please Trade Responsibly.
+
+    </div>
+
+
+  </div>
+
+</div>
+
+
+<!-- ================= AUTO REDIRECT ================= -->
+
+<script>
+
+let seconds = 10;
+
+const timer =
+document.getElementById("timer");
+
+
+const countdown =
+setInterval(function(){
+
+  seconds--;
+
+  timer.textContent =
+  seconds;
+
+
+  if(seconds <= 0){
+
+    clearInterval(countdown);
+
+
+    /* META TRACKING */
+
+    if(typeof fbq === "function"){
+
+      fbq(
+        "track",
+        "Lead"
+      );
+
+      fbq(
+        "trackCustom",
+        "TelegramAutoRedirect"
+      );
+
+    }
+
+
+    /* DIRECT TELEGRAM OPEN */
+
+    window.location.replace(
+      "https://t.me/+XYwUOwwo3gBiOTA1"
+    );
+
+  }
+
+},1000);
+
+</script>
+
+
+</body>
+</html>
